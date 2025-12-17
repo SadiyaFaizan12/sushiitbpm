@@ -8,8 +8,8 @@ from sentence_transformers import SentenceTransformer
 from npi_lookup import fetch_npi_realtime
 
 # --- CONFIGURATION ---
-DEMO_LIMIT = 5   # Only check first 5 rows against real API to keep it fast
-SAFE_MODE = True # Set False to force real API for ALL rows (Riskier)
+DEMO_LIMIT = 100   # Only check first 5 rows against real API to keep it fast
+SAFE_MODE = False # Set False to force real API for ALL rows (Riskier)
 
 app = FastAPI(title="AI Heroes Platform")
 templates = Jinja2Templates(directory="templates")
